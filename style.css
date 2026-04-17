@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #dcdcdc;
+}
+
+.cv {
+  width: 800px;
+  margin: 30px auto;
+  background: #e6e6e6;
+  border: 2px solid #000;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  border-bottom: 2px solid #000;
+}
+
+.name h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.photo img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid #000;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+}
+
+/* LEFT */
+.left {
+  width: 60%;
+  padding: 20px;
+}
+
+/* RIGHT */
+.right {
+  width: 40%;
+  padding: 20px;
+  border-left: 2px solid #000; /* garis tengah */
+}
+
+/* SECTION */
+.section {
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.section p {
+  font-size: 13px;
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
+
+.section ul {
+  padding-left: 18px;
+}
+
+.section li {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
